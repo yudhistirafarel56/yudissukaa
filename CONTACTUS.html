@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US</title>
+    <style>
+        body {
+            background-color: #ECF0F1;
+            font-family: sans-serif;
+            margin: 0;
+        }
+        .container {
+            width: 875px;
+            margin: 0 auto;
+            background-color: white;
+        }
+        .banner img {
+            display: block;
+            width: 100%;
+        }
+        nav {
+            background-color: #E67E22;
+            padding: 10px;
+            text-align: center;
+            color: #2C3E50;
+        }
+        nav a {
+            color: #2C3E50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            padding: 20px;
+            color: #2C3E50;
+        }
+        
+        h2 {
+            text-align: center;
+        }
+        p {
+            text-align: center;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            width: 150px;
+            padding-right: 10px;
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            flex: 1;
+            padding: 5px;
+        }
+
+        .form-actions {
+            padding-left: 160px;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: #ECF0F1;
+            text-align: center;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .clock-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        #clock {
+            background-color: #2C3E50;
+            color: #E67E22;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2em;
+            font-weight: bold;
+            padding: 15px 30px;
+            border-radius: 10px;
+            border: 3px solid #E67E22;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="banner">
+            <img src="GOOD_WILL_HUNTING.jpg" alt="Good Will Hunting Banner">
+        </div>
+        <nav>
+            <a href="index.html">HOME</a> |
+            <a href="gallery.html">GALLERY</a> |
+            CONTACT US |
+            <a href="ABOUTUS.html">ABOUT US</a> |
+        </nav>
+        <div class="content">
+            <div class="clock-wrapper">
+                <div id="clock"></div>
+            </div>
+            <h2>CONTACT US</h2>
+            <p>Silakan isi form di bawah ini untuk menghubungi kami:</p>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label>Nama:</label>
+                    <input type="text" name="nama">
+                </div>
+                
+                <div class="form-group">
+                    <label>Alamat:</label>
+                    <input type="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label>Kota:</label>
+                    <textarea name="pesan" rows="5"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Jenis Kelamin</label>
+                    <select>
+                        <option disabled selected>Pilih jenis kelamin</option>
+                        <option>Laki-laki</option>
+                        <option>Perempuan</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Pekerjaan:</label>
+                    <input type="text" name="pekerjaan">
+                </div>
+
+                <div class="form-group">
+                    <label>Hobby:</label>
+                    <input type="text" name="hobby">
+                </div>
+
+                <div class="form-group">
+                    <label>Pesan:</label>
+                    <textarea name="pesan" rows="5"></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <input type="submit" value="Kirim">
+                </div>
+            </form>
+        </div>
+        <footer>
+            &copy; Copyright Yudhistira Farel Ibrahim - 2025
+        </footer>
+        
+    </div>
+    <script>
+        function updateClock() {
+            var now = new Date();
+            var h = now.getHours();
+            var m = now.getMinutes();
+            var s = now.getSeconds();
+            h = h < 10 ? '0' + h : h;
+            m = m < 10 ? '0' + m : m;
+            s = s < 10 ? '0' + s : s;
+            document.getElementById('clock').textContent = h + ":" + m + ":" + s;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
